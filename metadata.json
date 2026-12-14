@@ -1,0 +1,6 @@
+{
+  "name": "Decmar Andrade Imóveis · Gramado e Canela",
+  "description": "Plataforma imobiliária premium de alto padrão em Gramado e Canela, Serra Gaúcha. CRECI 52340.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
